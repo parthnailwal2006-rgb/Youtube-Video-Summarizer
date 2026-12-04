@@ -1,0 +1,472 @@
+[
+  {
+    "name": "Link1",
+    "url": "https://youtu.be/gI-qXk7XojA?si=hF_IYgpPji46WkAU",
+    "process_status": 200,
+    "video_id": "gI-qXk7XojA",
+    "cached": false,
+    "chunk_count": 18,
+    "summary_chars": 5713,
+    "qa_results": [
+      {
+        "question": "What is Boolean logic, and what are its two possible values?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Boolean logic is a system of logical operations (such as NOT, AND, and OR) that works with variables whose values are limited to just two possibilities. In Boolean logic the only possible values a var"
+      },
+      {
+        "question": "How do AND, OR and NOT gates differ in their operations?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": true,
+        "answer_preview": "The video transcript does not provide enough information to answer that question."
+      },
+      {
+        "question": "How does an XOR gate behave when both its inputs are the same?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "When both inputs to an XOR gate are the same\u2014either both true or both false\u2014the gate\u2019s output is **false**. The transcript explains that \u201cXOR is like a regular OR, but with one difference: if both inp"
+      },
+      {
+        "question": "How can multiple simple logic gates be combined to create complex circuits?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Multiple simple gates can be wired together in series and parallel to form more sophisticated Boolean functions.\u202fFor example, the video shows how an **XOR** can be built by first feeding the inputs in"
+      },
+      {
+        "question": "Why are logic gates fundamental to how computers make decisions?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": false,
+        "answer_preview": "Logic gates are the physical building blocks that let a computer evaluate true\u2011or\u2011false conditions and therefore \u201cmake decisions.\u201d\u202fBy wiring gates together you can construct expressions such as \u201cName "
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link2",
+    "url": "https://www.youtube.com/watch?v=1GSjbWt0c9M",
+    "process_status": 200,
+    "video_id": "1GSjbWt0c9M",
+    "cached": false,
+    "chunk_count": 18,
+    "summary_chars": 5691,
+    "qa_results": [
+      {
+        "question": "Why do computers use binary instead of the decimal number system?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Computers are built from transistors that can only be in **two** states\u2014on or off, true or false. Because the hardware naturally gives us just two distinct values, it\u2019s most efficient to use a numberi"
+      },
+      {
+        "question": "How does the positional value system work in binary?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "In binary each digit (bit) has a **positional value** that is a power of two.\u202fThe right\u2011most column is the \u201cones\u201d place (2\u2070\u202f=\u202f1), the next column to the left is the \u201ctwos\u201d place (2\u00b9\u202f=\u202f2), then the \u201cfo"
+      },
+      {
+        "question": "How can a sequence of bits represent letters and characters?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "A computer turns letters into binary by assigning each character a numeric code and then storing that number as a fixed\u2011length sequence of bits. Early schemes used simple number\u2011to\u2011letter mappings (e."
+      },
+      {
+        "question": "What is the difference between a bit and a byte?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "A bit is the most basic unit of data \u2013 a single 0 or 1.  \nA byte is a group of eight bits; it\u2019s the standard \u201cword\u201d used to measure data size (e.g., 10\u202fbytes = 80\u202fbits)\u301003:00\u3011."
+      },
+      {
+        "question": "How do computers represent different types of information using binary?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": false,
+        "answer_preview": "Computers store every kind of data as long sequences of\u202f1s\u202fand\u202f0s (bits). By assigning meaning to groups of bits, they can encode many different kinds of information:\n\n* **Numbers** \u2013 A single binary "
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link3",
+    "url": "https://www.youtube.com/watch?v=fpnE6UAfbtU",
+    "process_status": 200,
+    "video_id": "fpnE6UAfbtU",
+    "cached": false,
+    "chunk_count": 21,
+    "summary_chars": 7036,
+    "qa_results": [
+      {
+        "question": "What is the difference between CPU registers and RAM?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "CPU registers are tiny, on\u2011chip storage elements that hold a single number for the processor to work with.\u202fThey are built from a small group of latches, and the number of bits they can store (their \u201cw"
+      },
+      {
+        "question": "Why are registers generally faster to access than RAM?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": true,
+        "answer_preview": "The video transcript does not provide enough information to answer that question."
+      },
+      {
+        "question": "How do latches help a computer store individual bits?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Latches are tiny memory cells that can hold a single binary value.\u202fWhen the write\u2011enable line is turned on, the data line can set the latch to\u202f0\u202for\u202f1, and when the enable line is turned off the latch "
+      },
+      {
+        "question": "How does a memory address help the CPU access data in RAM?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "A memory address is the \u201croad\u2011and\u2011avenue\u201d label that tells the CPU exactly which storage cell to reach.  \nEach bit of RAM sits at the intersection of a particular row and column, so the address is spl"
+      },
+      {
+        "question": "Why does a CPU need registers when it already has access to RAM?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": true,
+        "answer_preview": "The video transcript does not provide enough information to answer that question."
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link4",
+    "url": "https://www.youtube.com/watch?v=FZGugFqdr60",
+    "process_status": 200,
+    "video_id": "FZGugFqdr60",
+    "cached": false,
+    "chunk_count": 21,
+    "summary_chars": 6126,
+    "qa_results": [
+      {
+        "question": "What are the major components of a CPU, and what does each component do?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "The transcript describes a CPU as being built out of a few key functional blocks, each with a specific role:\n\n| Component | What it does (according to the transcript) |\n|-----------|------------------"
+      },
+      {
+        "question": "Explain the fetch-decode-execute cycle.",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "The fetch\u2011decode\u2011execute cycle is the three\u2011step process a CPU repeats to run each instruction:\n\n1. **Fetch** \u2013 The CPU reads the next instruction from memory.  \n   *The Instruction Address Register ("
+      },
+      {
+        "question": "What is the difference between the Arithmetic Logic Unit and the Control Unit?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "The Arithmetic Logic Unit (ALU) is the part of the CPU that **actually performs the arithmetic and logical calculations** on binary data.\u202fIt \u201ctakes in binary numbers and performs calculations\u201d\u202f[00:00]"
+      },
+      {
+        "question": "How do registers help the CPU execute instructions?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Registers give the CPU a place to keep the data it needs while it\u2019s carrying out an instruction.  In the video Carrie\u202fAnne explains that registers are \u201csmall, linear chunks of memory, useful for stori"
+      },
+      {
+        "question": "What is clock speed, and how does it relate to CPU performance?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Clock speed is the rate at which a CPU\u2019s internal clock \u201cticks,\u201d generating regular electrical pulses that drive each step of the fetch\u2011decode\u2011execute cycle.\u202fIt is measured in hertz (Hz), where one he"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link5",
+    "url": "https://www.youtube.com/watch?v=RU1u-js7db8",
+    "process_status": 200,
+    "video_id": "RU1u-js7db8",
+    "cached": false,
+    "chunk_count": 22,
+    "summary_chars": 5169,
+    "qa_results": [
+      {
+        "question": "Why did programmers move away from writing programs directly in machine code?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": false,
+        "answer_preview": "Programmers left machine\u2011code programming because it was low\u2011level, CPU\u2011specific, and required them to manage every detail of the hardware (registers, memory locations, jump addresses).  This made wri"
+      },
+      {
+        "question": "What is assembly language, and how is it different from machine language?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Assembly language is a text\u2011based, human\u2011readable way of writing program instructions using mnemonic codes such as \u201cLOAD_A\u202f14.\u201d\u202fIt serves as a thin veneer over the underlying binary instructions: an a"
+      },
+      {
+        "question": "What is the purpose of a compiler?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "A compiler is a specialized program that translates\u202f\u201csource\u201d code written in a high\u2011level programming language into a low\u2011level language\u2014such as assembly language or the binary machine code that the C"
+      },
+      {
+        "question": "How does an interpreter differ from a compiler?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": true,
+        "answer_preview": "The video transcript does not provide enough information to answer that question."
+      },
+      {
+        "question": "How do high-level programming languages make software development easier?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "High\u2011level programming languages simplify software development by hiding the low\u2011level details of the hardware and providing a more readable, expressive way to write code.  \n\n* They \u201cabstract away a l"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link6",
+    "url": "https://www.youtube.com/watch?v=l26oaHV7D40",
+    "process_status": 200,
+    "video_id": "l26oaHV7D40",
+    "cached": false,
+    "chunk_count": 23,
+    "summary_chars": 5630,
+    "qa_results": [
+      {
+        "question": "What is a programming statement, and how does it contribute to program execution?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "A programming statement is a single, complete instruction in a language\u2014much like a sentence in spoken language. For example, \u201cA\u202f=\u202f5\u201d is a programming\u2011language statement that tells the computer to sto"
+      },
+      {
+        "question": "How do conditional statements control the flow of a program?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Conditional (or \u201cif\u201d) statements let a program choose between different paths instead of just running straight from top to bottom.\u202fWhen the condition after the\u202fif\u202fis true, the code inside that block i"
+      },
+      {
+        "question": "What is the difference between a for loop and a while loop?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "A **while loop** is *condition\u2011controlled*: the loop keeps running as long as its condition remains true, and it can potentially repeat forever if the condition never becomes false\u202f[04:00].  \n\nA **for"
+      },
+      {
+        "question": "What are functions, and why are they useful in programming?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Functions are named blocks of code that package a specific piece of logic so it can be reused elsewhere in a program. By putting the exponent\u2011calculating logic into a function, you can call it by name"
+      },
+      {
+        "question": "How can conditionals, loops and functions work together to solve a problem?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Conditionals, loops, and functions can be chained together to break a problem into clear, reusable steps.  \n\n* First you set up any needed variables (e.g., `bonus = 0`).  \n* A **conditional** (`if\u2011sta"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link7",
+    "url": "https://www.youtube.com/watch?v=rL8X2mlNHPM",
+    "process_status": 200,
+    "video_id": "rL8X2mlNHPM",
+    "cached": false,
+    "chunk_count": 21,
+    "summary_chars": 6883,
+    "qa_results": [
+      {
+        "question": "What is an algorithm, and what properties make an algorithm useful?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "An algorithm is \u201cthe specific steps used to complete the computation\u201d\u202f\u2014 it is the ordered set of instructions that produces a result\u202f\u301000:00\u3011.  \n\nWhat makes an algorithm useful is how efficiently it ca"
+      },
+      {
+        "question": "How do sequence, selection and iteration help describe an algorithm?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Sequence, selection, and iteration are the three fundamental kinds of statements that make up an algorithm.\u202fIn the video they\u2019re introduced as the basic building blocks of a program:\u202fassignments (whic"
+      },
+      {
+        "question": "How can an algorithm solve a sorting problem?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "An algorithm solves a sorting problem by laying out a precise sequence of steps that rearranges the items in an array into a desired order. For example, the **Selection Sort** algorithm repeatedly loo"
+      },
+      {
+        "question": "Why is it important for an algorithm to produce the correct result?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "The transcript explains that an algorithm\u2019s purpose is to carry out a computation and give the right answer.  It notes that different ways of writing a function can \u201cachieve exactly the same numerical"
+      },
+      {
+        "question": "Why should programmers consider the efficiency of an algorithm when solving a problem?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Programmers should think about an algorithm\u2019s efficiency because, even when different algorithms give the same numerical result, the one that uses fewer steps (or less memory) will run faster and cons"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link8",
+    "url": "https://www.youtube.com/watch?v=O753uuutqH8",
+    "process_status": 200,
+    "video_id": "O753uuutqH8",
+    "cached": false,
+    "chunk_count": 20,
+    "summary_chars": 6173,
+    "qa_results": [
+      {
+        "question": "Why is software engineering more than simply writing code?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Software engineering isn\u2019t just about typing out a few lines of code; it\u2019s the whole discipline of turning a tiny piece of logic into a massive, reliable program.\u202fThe video explains that to build some"
+      },
+      {
+        "question": "Why do developers divide large software projects into smaller modules and functions?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Developers split a huge codebase into smaller modules and functions to **manage complexity and enable teamwork**.  \n\n* By breaking a big program into functional units, each team (or even a single prog"
+      },
+      {
+        "question": "What is the purpose of software testing?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Software testing is done to uncover bugs and \u201cget all the wrinkles out\u201d so that the program works as intended for as many users and situations as possible before it ships.\u202fIt\u2019s a vital effort that cre"
+      },
+      {
+        "question": "What challenges arise when multiple developers work on the same software project?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "When many programmers are editing the same codebase, several problems can pop up:\n\n* **Conflicts and duplicated effort** \u2013 If two people try to change the same piece of code at the same time, their ch"
+      },
+      {
+        "question": "How does a structured software engineering process help maintain large applications?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "A structured software\u2011engineering process gives huge programs the discipline they need to stay maintainable.  By treating development as a set of coordinated practices\u2014debugging, quality\u2011assurance tes"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link9",
+    "url": "https://www.youtube.com/watch?v=6-tKOHICqrI",
+    "process_status": 200,
+    "video_id": "6-tKOHICqrI",
+    "cached": false,
+    "chunk_count": 25,
+    "summary_chars": 7106,
+    "qa_results": [
+      {
+        "question": "What is an integrated circuit, and why was it an important development in computing?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "An integrated circuit (IC) is a single electronic component that contains all the parts of a circuit\u2014transistors, resistors, etc.\u2014\u201ccompletely integrated\u201d into one piece instead of being built from man"
+      },
+      {
+        "question": "What role do transistors play inside integrated circuits?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Transistors are the fundamental building blocks inside an integrated circuit.\u202fThey are the tiny active devices that make up the simple circuits (such as logic gates) packaged into a single IC, allowin"
+      },
+      {
+        "question": "What does Moore's Law describe?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Moore\u2019s Law describes the observed trend that roughly every two\u202fyears\u2014thanks to advances in materials and manufacturing\u2014twice as many transistors can be packed into the same amount of space\u202f[09:00]."
+      },
+      {
+        "question": "How did miniaturizing transistors help make computers smaller and more powerful?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Miniaturizing transistors gave computers three key advantages that let them shrink while getting faster and more capable.  \nBecause a smaller transistor moves far less electric charge, it can switch s"
+      },
+      {
+        "question": "What challenges arise as manufacturers attempt to fit more transistors onto a chip?",
+        "status": 200,
+        "sources_count": 3,
+        "no_info_fallback": false,
+        "answer_preview": "Manufacturers run into two major road\u2011blocks when they try to cram ever more transistors onto a chip:\n\n* **Photolithography limits** \u2013 The tiny patterns that define each transistor are drawn on a phot"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Link10",
+    "url": "https://www.youtube.com/watch?v=TQCr9RV7twk",
+    "process_status": 200,
+    "video_id": "TQCr9RV7twk",
+    "cached": false,
+    "chunk_count": 22,
+    "summary_chars": 6757,
+    "qa_results": [
+      {
+        "question": "What is the difference between computer memory and long-term storage?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": false,
+        "answer_preview": "Computer memory and long\u2011term storage serve different purposes:\n\n* **Computer memory** (often called RAM) is **volatile** \u2013 it loses its contents when power is removed. It is designed for fast, tempor"
+      },
+      {
+        "question": "Why do computers use a hierarchy of memory instead of relying on a single type?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": false,
+        "answer_preview": "Computers use a memory hierarchy because no single type of memory offers the ideal mix of speed, capacity, and cost.\u202fFast memory (like RAM) is very expensive, while slower memory (like hard\u2011disk or ma"
+      },
+      {
+        "question": "What is the difference between volatile and non-volatile memory?",
+        "status": 200,
+        "sources_count": 4,
+        "no_info_fallback": false,
+        "answer_preview": "Volatile memory loses its contents when power is removed \u2013 any data stored in it disappears if the device is unplugged or turned off.\u202fNon\u2011volatile storage, on the other hand, keeps the data even witho"
+      },
+      {
+        "question": "How do RAM, hard drives and SSDs differ in terms of speed and purpose?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": false,
+        "answer_preview": "RAM, hard drives, and SSDs each occupy a different spot in the computer\u2019s memory hierarchy:\n\n* **RAM (volatile memory)** \u2013 It is the fast, short\u2011term memory that a computer uses while it is running. B"
+      },
+      {
+        "question": "Why is there a trade-off between memory speed, storage capacity and cost?",
+        "status": 200,
+        "sources_count": 5,
+        "no_info_fallback": false,
+        "answer_preview": "The trade\u2011off exists because the faster a memory technology is, the more it costs per bit and the less capacity it can provide, while slower storage media are much cheaper and can hold far more data. "
+      }
+    ],
+    "error": null
+  }
+]
