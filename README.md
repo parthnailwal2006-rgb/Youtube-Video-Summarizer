@@ -123,14 +123,4 @@ Open `http://localhost:5173`.
 
 ---
 
-## Deployment Notes (Render & Vercel)
 
-- **Backend (Render Web Service):**
-  - Root Directory: `backend`
-  - Build Command: `pip install -r requirements.txt`
-  - Start Command: `uvicorn app.api.main:app --host 0.0.0.0 --port $PORT`
-  - Set `GROQ_API_KEY`, `GOOGLE_API_KEY`, `CORS_ORIGINS` (your Vercel URL without a trailing slash), and `CHROMA_PERSIST_DIR` / `VIDEO_CACHE_DIR` (mount `/var/data` if using a Render Persistent Disk).
-- **Frontend (Vercel):**
-  - Root Directory: `frontend`
-  - Build Command: `npm run build` | Output Directory: `dist`
-  - Set `VITE_API_BASE_URL=https://<your-backend>.onrender.com` (never expose backend API keys in Vercel).
