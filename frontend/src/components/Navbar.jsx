@@ -3,7 +3,7 @@ import { Plus, Video } from "lucide-react";
 export default function Navbar({
   backendOnline = false,
   showNewVideo = false,
-  onNewVideo,
+  onNewVideo = () => {},
 }) {
   return (
     <header className="h-14 border-b border-zinc-800 bg-zinc-950/90 backdrop-blur px-4 flex items-center justify-between sticky top-0 z-20">
@@ -19,6 +19,7 @@ export default function Navbar({
           <button
             type="button"
             onClick={onNewVideo}
+            aria-label="Create new video"
             className="text-xs bg-indigo-500 hover:bg-indigo-600 text-white font-medium px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5 transition-colors"
           >
             <Plus className="w-3.5 h-3.5" />
